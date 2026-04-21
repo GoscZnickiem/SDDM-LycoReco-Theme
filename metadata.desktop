@@ -1,0 +1,12 @@
+[SddmGreeterTheme]
+Name=sddm-lycoreco-theme
+Description=sddm-lycoreco-theme
+Author=goscznickiem
+Website=https://github.com/GoscZnickiem/SDDM-LycoReco-Theme
+License=GPL-3.0-or-later
+Type=sddm-theme
+Version=0.1
+MainScript=Main.qml
+Theme-Id=sddm-lycoreco-theme
+Theme-API=2.0
+QtVersion=6
